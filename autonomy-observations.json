@@ -1,0 +1,451 @@
+[
+  {
+    "at": "2026-12-11T15:07:58.205Z",
+    "position": {
+      "x": 82.49,
+      "y": 85,
+      "z": 21.55
+    },
+    "health": 20,
+    "food": 20,
+    "action": "Idle",
+    "inventory": {
+      "spruce_planks": 5,
+      "stick": 6,
+      "wooden_pickaxe": 1,
+      "spruce_log": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "crafting_table": 1
+    }
+  },
+  {
+    "at": "2026-12-11T15:07:59.204Z",
+    "position": {
+      "x": 82.49,
+      "y": 85,
+      "z": 21.55
+    },
+    "health": 20,
+    "food": 20,
+    "action": "Idle",
+    "inventory": {
+      "spruce_planks": 9,
+      "stick": 6,
+      "wooden_pickaxe": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "crafting_table": 1
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:06.265Z",
+    "position": {
+      "x": 82.49,
+      "y": 85,
+      "z": 21.55
+    },
+    "health": 20,
+    "food": 20,
+    "action": "Idle",
+    "inventory": {
+      "spruce_planks": 7,
+      "stick": 10,
+      "wooden_pickaxe": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "crafting_table": 1
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:13.284Z",
+    "position": {
+      "x": 81.5,
+      "y": 85,
+      "z": 22.3
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "stick": 10,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:14.318Z",
+    "position": {
+      "x": 81.5,
+      "y": 85,
+      "z": 22.3
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:15.317Z",
+    "position": {
+      "x": 80.7,
+      "y": 85,
+      "z": 22.46
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 1
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:16.326Z",
+    "position": {
+      "x": 80.61,
+      "y": 84,
+      "z": 22.47
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 2
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:17.303Z",
+    "position": {
+      "x": 80.61,
+      "y": 83,
+      "z": 22.47
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:23.320Z",
+    "position": {
+      "x": 80.61,
+      "y": 82,
+      "z": 22.47
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "cobblestone": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:25.329Z",
+    "position": {
+      "x": 80.61,
+      "y": 81,
+      "z": 22.47
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "cobblestone": 2,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:26.364Z",
+    "position": {
+      "x": 80.61,
+      "y": 80,
+      "z": 22.47
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "sweet_berries": 11,
+      "cobblestone": 3,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:28.344Z",
+    "position": {
+      "x": 80.61,
+      "y": 80,
+      "z": 22.47
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:collectBlocks",
+    "inventory": {
+      "sweet_berries": 11,
+      "cobblestone": 3,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 4
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:29.354Z",
+    "position": {
+      "x": 80.52,
+      "y": 80,
+      "z": 21.66
+    },
+    "health": 20,
+    "food": 20,
+    "action": "Idle",
+    "inventory": {
+      "sweet_berries": 11,
+      "cobblestone": 4,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 4
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:36.386Z",
+    "position": {
+      "x": 80.51,
+      "y": 80,
+      "z": 21.99
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:craftRecipe",
+    "inventory": {
+      "sweet_berries": 11,
+      "cobblestone": 4,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 4
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:37.393Z",
+    "position": {
+      "x": 80.51,
+      "y": 82.02,
+      "z": 22.48
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:craftRecipe",
+    "inventory": {
+      "sweet_berries": 11,
+      "cobblestone": 4,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "crafting_table": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:38.394Z",
+    "position": {
+      "x": 80.51,
+      "y": 81,
+      "z": 22.48
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:craftRecipe",
+    "inventory": {
+      "sweet_berries": 11,
+      "cobblestone": 4,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "spruce_planks": 7,
+      "stick": 10,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:39.403Z",
+    "position": {
+      "x": 80.51,
+      "y": 81,
+      "z": 22.48
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:craftRecipe",
+    "inventory": {
+      "stick": 8,
+      "stone_pickaxe": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "spruce_planks": 7,
+      "cobblestone": 1,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:43.420Z",
+    "position": {
+      "x": 80.51,
+      "y": 81,
+      "z": 22.48
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:craftRecipe",
+    "inventory": {
+      "stone_pickaxe": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "stick": 8,
+      "spruce_planks": 7,
+      "cobblestone": 1,
+      "dirt": 3
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:45.427Z",
+    "position": {
+      "x": 80.3,
+      "y": 80,
+      "z": 21.3
+    },
+    "health": 20,
+    "food": 20,
+    "action": "action:craftRecipe",
+    "inventory": {
+      "crafting_table": 1,
+      "stone_pickaxe": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "stick": 8,
+      "spruce_planks": 7,
+      "cobblestone": 1,
+      "dirt": 4
+    }
+  },
+  {
+    "at": "2026-12-11T15:08:48.437Z",
+    "position": {
+      "x": 80.5,
+      "y": 80,
+      "z": 21.3
+    },
+    "health": 20,
+    "food": 20,
+    "action": "Idle",
+    "inventory": {
+      "crafting_table": 1,
+      "stone_pickaxe": 1,
+      "sweet_berries": 11,
+      "porkchop": 1,
+      "rotten_flesh": 4,
+      "spruce_sapling": 3,
+      "wooden_pickaxe": 1,
+      "stick": 8,
+      "spruce_planks": 7,
+      "cobblestone": 1,
+      "dirt": 4
+    }
+  }
+]

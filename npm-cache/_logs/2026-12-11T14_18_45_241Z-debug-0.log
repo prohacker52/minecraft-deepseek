@@ -1,0 +1,31 @@
+0 verbose cli D:\Mindcraft\runtime\node-v22.24.0-win-x64\node.exe D:\Mindcraft\runtime\node-v22.24.0-win-x64\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.9
+2 info using node@v22.24.0
+3 silly config load:file:D:\Mindcraft\runtime\node-v22.24.0-win-x64\node_modules\npm\npmrc
+4 silly config load:file:D:\Mindcraft\mindcraft-0.1.4\.npmrc
+5 silly config load:file:C:\Users\soper\.npmrc
+6 silly config load:file:D:\Mindcraft\runtime\node-v22.24.0-win-x64\etc\npmrc
+7 verbose title npm install mineflayer@4.39.0
+8 verbose argv "install" "--save-exact" "mineflayer@4.39.0" "--cache" "D:\\Mindcraft\\npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\Mindcraft\npm-cache\_logs\2026-12-11T14_18_45_241Z-
+10 verbose logfile D:\Mindcraft\npm-cache\_logs\2026-12-11T14_18_45_241Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest mineflayer@4.39.0
+15 silly packumentCache full:https://registry.npmjs.org/mineflayer cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/mineflayer 8204ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmjs.org/mineflayer set size:504565 disposed:false
+18 silly placeDep ROOT mineflayer@4.39.0 REPLACE for:  want: 4.39.0
+19 silly reify mark retired [ 'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\mineflayer' ]
+20 silly reify moves {
+20 silly reify   'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\mineflayer': 'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\.mineflayer-nt14pZL3'
+20 silly reify }
+21 http cache mineflayer@https://registry.npmjs.org/mineflayer/-/mineflayer-4.39.0.tgz 0ms (cache hit)
+22 silly CHANGE node_modules/mineflayer
+23 verbose cwd D:\Mindcraft\mindcraft-0.1.4
+24 verbose os Windows_NT 10.0.26200
+25 verbose node v22.24.0
+26 verbose npm  v10.9.9
+27 verbose exit 0
+28 info ok

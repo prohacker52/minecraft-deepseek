@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {handleCompanionRequest,experienceSummary} from './src/agent/companion.js';
+const original=process.cwd();process.chdir(mkdtempSync(join(tmpdir(),'mindcraft-companion-test-')));
+const calls=[];const agent={name:'TestBot',prompter:{chat_model:{chatController:{abort(){calls.push('abort')}}}},self_prompter:{async stop(){calls.push('stopGoal')}},bot:{players:{copik4:{entity:{position:{offset(){return {}}}}}},entity:{position:{distanceTo(){return 2}}},async unequip(){calls.push('emptyHand')},async lookAt(){},attack(){calls.push('attack')}},async routeResponse(s,m){calls.push('reply')},history:{async save(){calls.push('save')}}};
+const execute=async(a,c)=>{calls.push(c)};
+await handleCompanionRequest(agent,'copik4','ударь меня',execute);
+assert.equal(calls.filter(c=>c==='attack').length,1);assert.ok(calls.indexOf('emptyHand')<calls.indexOf('attack'));
+assert.equal(await handleCompanionRequest(agent,'OtherPlayer','ударь меня',execute),null);
+await handleCompanionRequest(agent,'copik4','запомни: база у реки',execute);
+assert.ok(experienceSummary('TestBot').includes('база у реки'));
+await handleCompanionRequest(agent,'copik4','стой',execute);
+assert.ok(calls.includes('!stop'));
+process.chdir(original);
+console.log('PASS: one bare-hand hit, owner request required, persistent preference, stop action');

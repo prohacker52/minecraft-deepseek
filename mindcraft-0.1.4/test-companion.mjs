@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {companionIntent,normalizeCompanionCommand} from './src/agent/companion.js';
+for(const text of ['подойди сюда','QwenBot, подойди ко мне','иди ко мне']) assert.equal(companionIntent(text,'copik4').command,'!goToPlayer("copik4", 2)');
+assert.equal(companionIntent('следуй за мной','copik4').command,'!followPlayer("copik4", 2)');
+assert.equal(companionIntent('не подходи','copik4').kind,'stop');
+assert.equal(companionIntent('ударь меня','copik4').kind,'spar');
+assert.equal(companionIntent('не ударь меня','copik4'),null);
+assert.equal(companionIntent('ударь меня','OtherPlayer'),null);
+assert.equal(companionIntent('запомни: база у реки','copik4').text,'база у реки');
+for(const text of ['!goToPlayer','Иду! !goToPlayer copik4','!goToPlayer()']) assert.ok(normalizeCompanionCommand(text).includes('!goToPlayer("copik4", 2)'));
+const valid='!goToPlayer("nastushka", 3)';assert.equal(normalizeCompanionCommand(valid),valid);
+assert.equal(companionIntent('!goToPlayer("copik4", 2)','copik4'),null);
+console.log('PASS: natural requests, negative requests, owner-only sparring, memory input and command syntax');

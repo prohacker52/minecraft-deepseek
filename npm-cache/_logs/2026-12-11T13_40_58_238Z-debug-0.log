@@ -1,0 +1,41 @@
+0 verbose cli D:\Mindcraft\runtime\node-v22.24.0-win-x64\node.exe D:\Mindcraft\runtime\node-v22.24.0-win-x64\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.9
+2 info using node@v22.24.0
+3 silly config load:file:D:\Mindcraft\runtime\node-v22.24.0-win-x64\node_modules\npm\npmrc
+4 silly config load:file:D:\Mindcraft\mindcraft-0.1.4\.npmrc
+5 silly config load:file:C:\Users\soper\.npmrc
+6 silly config load:file:D:\Mindcraft\runtime\node-v22.24.0-win-x64\etc\npmrc
+7 verbose title npm install minecraft-data@3.119.0
+8 verbose argv "install" "--save-exact" "minecraft-data@3.119.0" "--cache" "D:\\Mindcraft\\npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\Mindcraft\npm-cache\_logs\2026-12-11T13_40_58_238Z-
+10 verbose logfile D:\Mindcraft\npm-cache\_logs\2026-12-11T13_40_58_238Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest minecraft-data@3.119.0
+15 silly packumentCache full:https://registry.npmjs.org/minecraft-data cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/minecraft-data 5206ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmjs.org/minecraft-data set size:879170 disposed:false
+18 silly placeDep ROOT minecraft-data@3.119.0 REPLACE for:  want: 3.119.0
+19 silly reify mark retired [ 'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\minecraft-data' ]
+20 silly reify mark retired [
+20 silly reify   'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\minecraft-protocol\\node_modules\\minecraft-data'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\mineflayer\\node_modules\\minecraft-data'
+21 silly reify ]
+22 silly reify moves {
+22 silly reify   'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\minecraft-data': 'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\.minecraft-data-g1QJz8YU',
+22 silly reify   'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\minecraft-protocol\\node_modules\\minecraft-data': 'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\minecraft-protocol\\node_modules\\.minecraft-data-btZVCsuk',
+22 silly reify   'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\mineflayer\\node_modules\\minecraft-data': 'D:\\Mindcraft\\mindcraft-0.1.4\\node_modules\\mineflayer\\node_modules\\.minecraft-data-VWb9I53K'
+22 silly reify }
+23 http cache minecraft-data@https://registry.npmjs.org/minecraft-data/-/minecraft-data-3.119.0.tgz 0ms (cache hit)
+24 silly REMOVE node_modules/mineflayer/node_modules/minecraft-data
+25 silly REMOVE node_modules/minecraft-protocol/node_modules/minecraft-data
+26 silly CHANGE node_modules/minecraft-data
+27 verbose cwd D:\Mindcraft\mindcraft-0.1.4
+28 verbose os Windows_NT 10.0.26200
+29 verbose node v22.24.0
+30 verbose npm  v10.9.9
+31 verbose exit 0
+32 info ok
